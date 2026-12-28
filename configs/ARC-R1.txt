@@ -1,0 +1,17 @@
+hostname ARC-R1
+!
+ip access-list extended GUEST_ISOLATION
+ deny ip 198.51.100.0 0.0.0.255 192.0.2.0 0.0.0.255
+ permit ip any any
+!
+interface GigabitEthernet0/0
+ no shutdown
+!
+interface GigabitEthernet0/0.10
+ encapsulation dot1Q 10
+ ip address 192.0.2.1 255.255.255.0
+!
+interface GigabitEthernet0/0.20
+ encapsulation dot1Q 20
+ ip address 198.51.100.1 255.255.255.0
+ ip access-group GUEST_ISOLATION in
