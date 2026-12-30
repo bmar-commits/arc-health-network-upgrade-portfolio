@@ -3,7 +3,7 @@
 ## Part 1 baseline
 
 - Part 1 records VLAN 10 and 20 configuration, an 802.1Q trunk, router-on-a-stick, and inbound guest filtering.
-- The original VLAN screenshot (not included in this public edition) confirms VLAN 10 on Fa0/1 and VLAN 20 on Fa0/2.
+- The [VLAN screenshot](../screenshots/vlan-verification.png) (cropped) confirms VLAN 10 on Fa0/1 and VLAN 20 on Fa0/2.
 - Part 1 reports successful pings to both gateways, blocked guest-to-employee traffic, and ACL counters. See [CR-001](CR-001-Guest-Network-Segmentation.md) for the reported results.
 - The original Packet Tracer project was located in the local Packet Tracer saves folder and is pending content review. The device backups, topology screenshot, and ACL screenshot are pending intake. The Cisco examples here were reconstructed from the documented design.
 

@@ -109,7 +109,7 @@ The change demonstrated VLAN configuration, inter-VLAN routing, ACL implementati
 
 ## 8. Supporting Evidence
 
-- Original VLAN verification screenshot retained privately.
+- [VLAN membership screenshot](../screenshots/vlan-verification.png) (cropped)
 - [Artifact and test status](PROJECT-STATUS.md)
 
 The addressing in this record uses documentation ranges. See [network design](NETWORK-DESIGN.md) for the addressing plan and topology.
